@@ -37,3 +37,10 @@ export function precoBR(valor: number): string {
     maximumFractionDigits: 0,
   }).format(valor);
 }
+
+// Valor do metro quadrado, sem centavos quebrados: preço dividido pela área da ficha
+// (construída nas casas, útil nos apartamentos e salas, do terreno nos lotes).
+export function precoM2BR(preco: number, area: number): string | null {
+  if (!(preco > 0) || !(area > 0)) return null;
+  return `(R$ ${Math.round(preco / area).toLocaleString('pt-BR', { minimumFractionDigits: 2 })}/m²)`;
+}

@@ -2,7 +2,7 @@
 import { getCollection, render } from 'astro:content';
 import { Image, getImage } from 'astro:assets';
 import Base from '../../layouts/Base.astro';
-import { fotosDe, precoBR } from '../../lib/fotos';
+import { fotosDe, precoBR, precoM2BR } from '../../lib/fotos';
 import { waLink } from '../../lib/site';
 import { eixoOcultaBairro } from '../../lib/eixos';
 
@@ -117,6 +117,7 @@ const breadcrumbLd = {
         <div class="prop-info">
           <h1>{d.titulo}</h1>
           <div class="prop-preco">{precoBR(d.preco)}</div>
+          {precoM2BR(d.preco, d.areaUtil) && <div class="prop-m2 num">{precoM2BR(d.preco, d.areaUtil)}</div>}
 
           {lpUrl && (
             <a class="prop-lp" href={lpUrl}>

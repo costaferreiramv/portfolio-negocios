@@ -2,7 +2,7 @@
 import { getCollection } from 'astro:content';
 import { Image, getImage } from 'astro:assets';
 import Base from '../layouts/Base.astro';
-import { capaDe, precoBR } from '../lib/fotos';
+import { capaDe, precoBR, precoM2BR } from '../lib/fotos';
 import { EIXOS, eixoOcultaBairro } from '../lib/eixos';
 import { imagemZonaSul, waLink } from '../lib/site';
 import { DESTAQUES } from '../lib/destaques';
@@ -347,7 +347,10 @@ const eixosImg = await Promise.all(
                   <span class="haste"></span>
                 </div>
                 <div class="preco">
-                  <span class="v num">{precoBR(imovel.data.preco)}</span>
+                  <span class="valores">
+                    <span class="v num">{precoBR(imovel.data.preco)}</span>
+                    <span class="m2 num">{precoM2BR(imovel.data.preco, imovel.data.areaUtil)}</span>
+                  </span>
                   <span class="ir">Ver detalhes →</span>
                 </div>
               </div>

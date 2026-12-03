@@ -16,6 +16,32 @@ fotos: casa-cidade-jardim-cr0078
 capa: 1
 ---
 
-Casa composta por sala ampla com ambientes integrados, 4 suítes sendo a máster com closet, edícula completa com 60 m² distribuídos em amplas áreas de trabalho, cozinha, banheiro e depósito, cozinha planejada com despensa e área de serviço independente com entrada direito da garagem, dormitório e banheiro
+Casa térrea de 350 m² no Cidade Jardim, em terreno de 1.000 m², com 4 suítes, edícula completa de 60 m², varanda gourmet, piscina e pomar.
 
-O imóvel conta ainda com varanda gourmet com pé-direito duplo e churrasqueira, piscina, sistema de aquecimento solar, jardim paisagístico, pomar com árvores frutíferas e garagem para até 8 veículos, sendo 3 cobertos. Entre em contato para mais informações e agende uma visita para conhecer este imóvel.
+## O imóvel
+
+- 350 m² de área construída em terreno de 1.000 m²
+- 5 dormitórios, sendo 4 suítes, incluindo a máster com closet
+- Sala ampla com ambientes integrados
+- Cozinha planejada com despensa
+- Área de serviço independente, com entrada direta pela garagem, dormitório e banheiro
+- Edícula completa de 60 m², com amplas áreas de trabalho, cozinha, banheiro e depósito
+- Garagem para até 8 veículos, sendo 3 cobertos
+
+## Lazer
+
+- Varanda gourmet com pé-direito duplo e churrasqueira
+- Piscina
+- Jardim paisagístico
+- Pomar com árvores frutíferas
+
+## Diferenciais
+
+- Edícula completa, com cozinha e banheiro próprios
+- Sistema de aquecimento solar
+- Terreno amplo, com jardim e pomar
+
+## Condições
+
+- Aceita permuta
+- Valores e disponibilidade sujeitos a confirmação

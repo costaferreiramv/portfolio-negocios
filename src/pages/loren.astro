@@ -468,6 +468,11 @@ const cred = { ...r('creditos', 'Incorporação: Luduna e Rodoban. Construção:
           if (window.fbq) {
             fbq('track', 'Lead', { content_name: 'Loren Residence', content_category: a.dataset.ev });
           }
+          /* aviso no CRM: o clique não traz telefone, serve de lembrete para cadastrar o lead */
+          try {
+            fetch('/api/clique', { method: 'POST', keepalive: true, headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({ pagina: 'loren', botao: a.dataset.ev }) });
+          } catch (e) { /* nunca atrapalha a abertura do WhatsApp */ }
         });
       });
     })();

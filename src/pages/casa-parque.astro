@@ -1,0 +1,611 @@
+---
+/* Landing page do Casa Parque (Parque Una, Gávea, Uberlândia).
+   Fonte: página do empreendimento e catálogo da Idealiza Cidades.
+   Identidade própria, diferente da LP do Loren: verde-sálvia, terracota e
+   linho, Playfair Display com Urbanist, cantos em arco; abertura em duas
+   metades, plantas em abas e lazer em trilho lateral. */
+import '@fontsource-variable/playfair-display';
+import '@fontsource-variable/playfair-display/wght-italic.css';
+import '@fontsource-variable/urbanist';
+import LP from '../layouts/LP.astro';
+import { waLink } from '../lib/site';
+import assets from '../data/casa-parque-assets.json';
+
+const A = assets as Record<string, number[]>;
+const D = '/casa-parque/';
+function img(nome: string, alt: string) {
+  const [w, h, pw] = A[nome];
+  return { src: `${D}${nome}.webp`, srcset: `${D}${nome}-900.webp ${pw}w, ${D}${nome}.webp ${w}w`, width: w, height: h, alt };
+}
+
+const URL_PAGINA = new URL('/casa-parque/', Astro.site).href;
+const MSG_ANDARES = 'Olá Marcus, vi a página do Casa Parque e quero saber quais andares estão disponíveis.';
+const MSG_GERAL = 'Olá Marcus, vi a página do Casa Parque e gostaria de saber mais sobre o empreendimento.';
+
+const FICHA = [
+  { t: 'Apartamento por andar', n: '1' },
+  { t: 'Área a partir de', n: '245 m²' },
+  { t: 'Suítes', n: '4 ou 3' },
+  { t: 'Na varanda', n: 'Piscina privativa' },
+  { t: 'Chegada', n: 'Elevador privativo' },
+];
+
+const AMBIENTES = [
+  { img: img('living', 'Sala de estar e jantar integradas à varanda (imagem ilustrativa)'), rot: 'Living', t: 'A sala se abre para a varanda',
+    d: 'Estar e jantar integrados, com ventilação cruzada. O horizonte entra em casa junto com a luz.' },
+  { img: img('varanda-piscina', 'Varanda privativa com piscina e churrasqueira (imagem ilustrativa)'), rot: 'Varanda', t: 'Piscina e churrasqueira só suas',
+    d: 'Piscina privativa e espaço gourmet com churrasqueira a carvão, de frente para o Parque Una.' },
+  { img: img('suite-master', 'Suíte máster com closet (imagem ilustrativa)'), rot: 'Suíte máster', t: 'Um canto de silêncio',
+    d: 'Closet, banheiro com banheira de imersão e ventilação cruzada.' },
+  { img: img('escritorio', 'Escritório na planta de três suítes (imagem ilustrativa)'), rot: 'Escritório', t: 'Trabalhar sem sair de casa',
+    d: 'Na planta de três suítes, um dos quartos vira escritório.' },
+];
+
+const PLANTAS = [
+  { id: 'quatro', aba: 'Quatro suítes', img: img('planta-4-suites', 'Planta com quatro suítes, 247,46 m²'),
+    itens: ['Quatro suítes, sendo a máster com closet e banheira', 'Living com sala de estar e jantar', 'Varanda com piscina e churrasqueira a carvão', 'Lavabo, cozinha e área de serviço', 'Elevador privativo e elevador de serviço'] },
+  { id: 'escritorio', aba: 'Três suítes e escritório', img: img('planta-escritorio', 'Planta com três suítes e escritório, 247,46 m²'),
+    itens: ['Três suítes, sendo a máster com closet e banheira', 'Escritório de 10,09 m²', 'Varanda com piscina e churrasqueira a carvão', 'Lavabo, cozinha e área de serviço', 'Elevador privativo e elevador de serviço'] },
+  { id: 'estendida', aba: 'Sala estendida', img: img('planta-sala-estendida', 'Planta com sala estendida e três suítes, 247,46 m²'),
+    itens: ['Três suítes, sendo a máster com closet e banheira', 'Living ampliado, com um segundo ambiente de estar', 'Varanda com piscina e churrasqueira a carvão', 'Lavabo, cozinha e área de serviço', 'Elevador privativo e elevador de serviço'] },
+];
+
+const LAZER = [
+  { img: img('piscina', 'Piscina semiolímpica do condomínio (imagem ilustrativa)'), t: 'Piscina semiolímpica', d: 'Com solário e sombra para os dias quentes.' },
+  { img: img('salao', 'Salão de festas, área interna (imagem ilustrativa)'), t: 'Salão de festas', d: 'Cozinha de apoio e churrasqueira a carvão.' },
+  { img: img('terraco', 'Terraço do salão de festas (imagem ilustrativa)'), t: 'Terraço do salão', d: 'Estar ao ar livre com vista para o parque.' },
+  { img: img('academia', 'Academia, área interna (imagem ilustrativa)'), t: 'Academia', d: 'Espaço interno equipado.' },
+  { img: img('academia-externa', 'Academia, área externa (imagem ilustrativa)'), t: 'Academia ao ar livre', d: 'Área externa sob o pergolado.' },
+  { img: img('criancas', 'Espaço das crianças (imagem ilustrativa)'), t: 'Espaço das crianças', d: 'Com vista para a academia e o salão de festas.' },
+  { img: img('hall', 'Hall de entrada com estar e muxarabis (imagem ilustrativa)'), t: 'Hall de entrada', d: 'Estar aberto para o jardim, coberto por muxarabis.' },
+];
+
+const parque = img('parque', 'Vista do Parque Una com lago, áreas verdes e Casa Una (imagem ilustrativa)');
+const torre = img('torre', 'Torre do Casa Parque entre as árvores (imagem ilustrativa)');
+const hero = img('varanda-piscina', 'Varanda privativa com piscina do Casa Parque (imagem ilustrativa)');
+const lazerPlanta = img('planta-lazer', 'Implantação do segundo pavimento, área de lazer');
+
+const descricao =
+  'Casa Parque, no Parque Una, no Gávea, Uberlândia: um apartamento por andar, a partir de 245 m², com piscina privativa na varanda. Veja plantas, vídeo e lazer.';
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'ApartmentComplex',
+  name: 'Casa Parque',
+  description: descricao,
+  url: URL_PAGINA,
+  image: new URL('/casa-parque/og.jpg', Astro.site).href,
+  address: { '@type': 'PostalAddress', addressLocality: 'Uberlândia', addressRegion: 'MG', addressCountry: 'BR' },
+};
+---
+
+<LP
+  title="Casa Parque, um apartamento por andar no Parque Una | Portfólio Negócios"
+  description={descricao}
+  image="/casa-parque/og.jpg"
+  canonical={URL_PAGINA}
+  jsonLd={jsonLd}
+>
+  <!-- ABERTURA -->
+  <header class="cp-abre">
+    <div class="cp-abre-txt">
+      <img class="cp-casa-marca" src="/loren/portfolio-logo-navy.png" width="180" height="258" alt="Portfólio Negócios Imobiliários" />
+      <p class="cp-nome"><span>Casa</span> Parque</p>
+      <h1>Coração de casa, <em>horizonte de apartamento.</em></h1>
+      <p class="cp-abre-meta">Um apartamento por andar no Parque Una, no Gávea. Em obras.</p>
+      <div class="cp-abre-acoes">
+        <a class="cp-btn cp-btn-terra" href="#plantas">Ver as plantas</a>
+        <a class="cp-btn cp-btn-linha" href="#contato">Falar com o corretor</a>
+      </div>
+    </div>
+    <figure class="cp-abre-img">
+      <img {...hero} sizes="(max-width:900px) 100vw, 58vw" fetchpriority="high" />
+      <figcaption>Imagem ilustrativa</figcaption>
+    </figure>
+  </header>
+
+  <!-- FICHA -->
+  <section class="cp-ficha" aria-label="O empreendimento em resumo">
+    <dl class="cp-wrap">
+      {FICHA.map((f) => (
+        <div><dt>{f.t}</dt><dd>{f.n}</dd></div>
+      ))}
+    </dl>
+  </section>
+
+  <!-- CONCEITO -->
+  <section class="cp-sec cp-conceito">
+    <div class="cp-wrap cp-conceito-grade">
+      <div>
+        <p class="cp-rot">O Casa Parque</p>
+        <h2>Um andar inteiro <em>para a sua família</em></h2>
+        <p>A amplitude de uma casa com a praticidade de um apartamento. A torre fica de frente para o Parque Una, envolvida por um paisagismo com espécies do cerrado.</p>
+        <p>Orientação solar leste e oeste, com frente sul, e luz natural ao longo do dia. Na arquitetura, tons neutros e terrosos e acabamentos de origem mineral.</p>
+      </div>
+      <figure class="cp-arco">
+        <img {...torre} sizes="(max-width:900px) 90vw, 440px" loading="lazy" />
+        <figcaption>Imagem ilustrativa</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- POR DENTRO -->
+  <section class="cp-sec cp-dentro">
+    <div class="cp-wrap cp-cab">
+      <p class="cp-rot">Por dentro</p>
+      <h2>Do elevador <em>à varanda</em></h2>
+    </div>
+    <div class="cp-wrap">
+      {AMBIENTES.map((a) => (
+        <article class="cp-amb">
+          <figure>
+            <button type="button" class="cp-zoom" data-full={a.img.src} data-alt={a.img.alt} aria-label={`Ampliar: ${a.rot}`}>
+              <img {...a.img} sizes="(max-width:900px) 92vw, 760px" loading="lazy" />
+            </button>
+            <figcaption>Imagem ilustrativa</figcaption>
+          </figure>
+          <div>
+            <p class="cp-rot">{a.rot}</p>
+            <h3>{a.t}</h3>
+            <p>{a.d}</p>
+          </div>
+        </article>
+      ))}
+    </div>
+  </section>
+
+  <!-- PLANTAS -->
+  <section class="cp-sec cp-plantas" id="plantas">
+    <div class="cp-wrap cp-cab">
+      <p class="cp-rot">Plantas</p>
+      <h2>Três formas de viver <em>os mesmos 247,46 m²</em></h2>
+      <p class="cp-sub">Escolha a configuração. Toque na planta para ampliar. O empreendimento tem apartamentos a partir de 245 m².</p>
+    </div>
+    <div class="cp-wrap">
+      <div class="cp-abas" role="tablist" aria-label="Opções de planta">
+        {PLANTAS.map((p, i) => (
+          <button type="button" role="tab" id={`aba-${p.id}`} aria-controls={`planta-${p.id}`} aria-selected={i === 0 ? 'true' : 'false'}>{p.aba}</button>
+        ))}
+      </div>
+      {PLANTAS.map((p) => (
+        <div class="cp-planta" role="tabpanel" id={`planta-${p.id}`} aria-labelledby={`aba-${p.id}`}>
+          <button type="button" class="cp-zoom cp-zoom-pl" data-full={p.img.src} data-alt={p.img.alt} aria-label={`Ampliar: ${p.img.alt}`}>
+            <img {...p.img} sizes="(max-width:900px) 92vw, 780px" loading="lazy" />
+          </button>
+          <div>
+            <h3>{p.aba}</h3>
+            <p class="cp-planta-area">247,46 m² privativos</p>
+            <ul>{p.itens.map((x) => <li>{x}</li>)}</ul>
+          </div>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <!-- VÍDEO -->
+  <section class="cp-sec cp-video">
+    <div class="cp-wrap cp-cab">
+      <p class="cp-rot">Vídeo</p>
+      <h2>Veja o Casa Parque <em>em movimento</em></h2>
+    </div>
+    <div class="cp-wrap">
+      <button type="button" class="cp-player" id="cp-player" data-yt="BW6MNbjkD5A" aria-label="Assistir ao vídeo do Casa Parque">
+        <img src="/casa-parque/video-poster.jpg" width="1280" height="720" alt="" loading="lazy" />
+        <span aria-hidden="true"></span>
+      </button>
+    </div>
+  </section>
+
+  <!-- LAZER -->
+  <section class="cp-sec cp-lazer">
+    <div class="cp-wrap cp-cab cp-cab-trilho">
+      <div>
+        <p class="cp-rot">Lazer e áreas comuns</p>
+        <h2>É só descer <em>até o segundo pavimento</em></h2>
+      </div>
+      <div class="cp-setas">
+        <button type="button" data-dir="-1" aria-label="Ambiente anterior">←</button>
+        <button type="button" data-dir="1" aria-label="Próximo ambiente">→</button>
+      </div>
+    </div>
+    <ul class="cp-trilho" id="cp-trilho" tabindex="0" aria-label="Ambientes do condomínio">
+      {LAZER.map((l) => (
+        <li>
+          <button type="button" class="cp-zoom" data-full={l.img.src} data-alt={l.img.alt} aria-label={`Ampliar: ${l.t}`}>
+            <img {...l.img} sizes="(max-width:700px) 82vw, 520px" loading="lazy" />
+          </button>
+          <h3>{l.t}</h3>
+          <p>{l.d}</p>
+        </li>
+      ))}
+    </ul>
+    <div class="cp-wrap cp-pavimentos">
+      <button type="button" class="cp-zoom cp-zoom-pl" data-full={lazerPlanta.src} data-alt={lazerPlanta.alt} aria-label={`Ampliar: ${lazerPlanta.alt}`}>
+        <img {...lazerPlanta} sizes="(max-width:900px) 92vw, 640px" loading="lazy" />
+      </button>
+      <div>
+        <h3>No térreo</h3>
+        <ul>
+          <li>Hall de entrada com estar e área externa</li>
+          <li>Guarita</li>
+          <li>Depósito</li>
+          <li>Bicicletário</li>
+          <li>Vaga para visitantes</li>
+        </ul>
+        <p>No subsolo, entradas social e de serviço separadas.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PARQUE UNA -->
+  <section class="cp-parque">
+    <figure>
+      <img {...parque} sizes="100vw" loading="lazy" />
+      <figcaption>Imagem ilustrativa</figcaption>
+    </figure>
+    <div class="cp-wrap">
+      <div class="cp-parque-caixa">
+        <p class="cp-rot">Localização</p>
+        <h2>O parque é <em>o seu quintal</em></h2>
+        <p>O Parque Una é um bairro planejado e aberto, com áreas verdes, lazer, comércio e serviços a uma curta caminhada. O lago, o playground, os decks e a Casa Una já foram entregues.</p>
+        <dl>
+          <div><dt>Uberlândia Shopping</dt><dd>100 m</dd></div>
+          <div><dt>UNITRI</dt><dd>200 m</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUEM FAZ -->
+  <section class="cp-sec cp-quem">
+    <div class="cp-wrap">
+      <p class="cp-rot">Quem assina o projeto</p>
+      <dl>
+        <div><dt>Incorporação</dt><dd>Idealiza Cidades</dd></div>
+        <div><dt>Arquitetura</dt><dd>IDEIA1</dd></div>
+        <div><dt>Paisagismo</dt><dd>EXP Urbanismo</dd></div>
+        <div><dt>Interiores</dt><dd>Architects Office</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section class="cp-contato" id="contato">
+    <div class="cp-wrap cp-contato-grade">
+      <div>
+        <p class="cp-rot">Seu andar</p>
+        <h2>Quer saber o que <em>ainda está disponível?</em></h2>
+        <p>Deixe seu nome e WhatsApp que eu chamo para mostrar as plantas e os andares. Se preferir, fale comigo agora.</p>
+        <div class="cp-contato-wa">
+          <a class="cp-btn cp-btn-claro" href={waLink(MSG_ANDARES)} target="_blank" rel="noopener" data-ev="andares">Consultar andares no WhatsApp</a>
+          <a class="cp-btn cp-btn-linha" href={waLink(MSG_GERAL)} target="_blank" rel="noopener" data-ev="whatsapp">Tirar uma dúvida</a>
+        </div>
+      </div>
+      <form class="cp-form" id="cp-form">
+        <label>Seu nome<input type="text" name="nome" autocomplete="name" maxlength="100" required /></label>
+        <label>WhatsApp com DDD<input type="tel" name="telefone" autocomplete="tel" inputmode="tel" maxlength="20" placeholder="(34) 99999-9999" required /></label>
+        <input type="text" name="site" tabindex="-1" autocomplete="off" aria-hidden="true" class="cp-isca" />
+        <button type="submit" class="cp-btn cp-btn-terra">Quero ser chamado</button>
+        <small>Seus dados são usados só para este atendimento. <a href="/privacidade/">Política de privacidade</a></small>
+        <p class="cp-aviso" id="cp-aviso" role="status" hidden></p>
+      </form>
+    </div>
+  </section>
+
+  <section class="cp-legal">
+    <div class="cp-wrap">
+      <p>
+        Memorial de Incorporação registrado sob o nº R-5-261.888 do 1º Ofício de Imóveis de Uberlândia, Minas Gerais.
+        As imagens são ilustrativas. Decoração, equipamentos e mobiliário são sugestões e não fazem parte da entrega da incorporadora.
+        O paisagismo é uma sugestão e mostra plantas em porte adulto, a ser atingido após a entrega.
+      </p>
+    </div>
+  </section>
+
+  <a class="cp-fixo cp-some" id="cp-fixo" href={waLink(MSG_GERAL)} target="_blank" rel="noopener" data-ev="whatsapp">Falar no WhatsApp</a>
+
+  <dialog class="cp-lb" id="cp-lb" aria-label="Imagem ampliada">
+    <button type="button" id="cp-lb-x" aria-label="Fechar">✕</button>
+    <img id="cp-lb-img" src="" alt="" />
+  </dialog>
+
+  <script is:inline>
+    (function () {
+      var NOME = 'Casa Parque';
+
+      var fl = document.querySelector('.lp-foot-logo');
+      if (fl) { fl.removeAttribute('srcset'); fl.src = '/loren/portfolio-logo.png'; fl.removeAttribute('width'); fl.removeAttribute('height'); }
+
+      /* ampliação */
+      var lb = document.getElementById('cp-lb');
+      var lbImg = document.getElementById('cp-lb-img');
+      document.querySelectorAll('.cp-zoom').forEach(function (b) {
+        b.addEventListener('click', function () {
+          lbImg.src = b.dataset.full; lbImg.alt = b.dataset.alt || '';
+          if (lb.showModal) lb.showModal(); else lb.setAttribute('open', '');
+        });
+      });
+      function fecha() { if (lb.close) lb.close(); else lb.removeAttribute('open'); }
+      document.getElementById('cp-lb-x').addEventListener('click', fecha);
+      lb.addEventListener('click', function (e) { if (e.target === lb) fecha(); });
+
+      /* abas das plantas (sem JS, as três aparecem em sequência) */
+      var abas = Array.prototype.slice.call(document.querySelectorAll('.cp-abas [role="tab"]'));
+      function escolhe(i, foca) {
+        abas.forEach(function (a, j) {
+          a.setAttribute('aria-selected', i === j ? 'true' : 'false');
+          a.tabIndex = i === j ? 0 : -1;
+          document.getElementById(a.getAttribute('aria-controls')).hidden = i !== j;
+        });
+        if (foca) abas[i].focus();
+      }
+      abas.forEach(function (a, i) {
+        a.addEventListener('click', function () { escolhe(i); });
+        a.addEventListener('keydown', function (e) {
+          if (e.key === 'ArrowRight') { e.preventDefault(); escolhe((i + 1) % abas.length, true); }
+          if (e.key === 'ArrowLeft') { e.preventDefault(); escolhe((i - 1 + abas.length) % abas.length, true); }
+        });
+      });
+      escolhe(0);
+
+      /* trilho do lazer */
+      var trilho = document.getElementById('cp-trilho');
+      document.querySelectorAll('.cp-setas button').forEach(function (b) {
+        b.addEventListener('click', function () {
+          var passo = trilho.querySelector('li').offsetWidth + 24;
+          trilho.scrollBy({ left: passo * Number(b.dataset.dir), behavior: 'smooth' });
+        });
+      });
+
+      /* vídeo: o YouTube só carrega quando a pessoa pede */
+      var pl = document.getElementById('cp-player');
+      pl.addEventListener('click', function () {
+        var f = document.createElement('iframe');
+        f.src = 'https://www.youtube-nocookie.com/embed/' + pl.dataset.yt + '?autoplay=1&rel=0';
+        f.title = 'Vídeo do Casa Parque';
+        f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+        f.allowFullscreen = true;
+        f.className = 'cp-iframe';
+        pl.replaceWith(f);
+      });
+
+      /* botão fixo no celular: some na abertura e no contato */
+      var fixo = document.getElementById('cp-fixo');
+      if ('IntersectionObserver' in window) {
+        var visiveis = new Set();
+        var io = new IntersectionObserver(function (es) {
+          es.forEach(function (e) { if (e.isIntersecting) visiveis.add(e.target); else visiveis.delete(e.target); });
+          fixo.classList.toggle('cp-some', visiveis.size > 0);
+        });
+        ['.cp-abre', '.cp-contato', '.lp-foot'].forEach(function (s) { var el = document.querySelector(s); if (el) io.observe(el); });
+      }
+
+      /* formulário: grava o contato (e-mail e CRM) e conta como Lead no Pixel */
+      var form = document.getElementById('cp-form');
+      var aviso = document.getElementById('cp-aviso');
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var nome = form.elements.nome.value.trim();
+        var telefone = form.elements.telefone.value.trim();
+        var botao = form.querySelector('button');
+        function avisa(t) { aviso.textContent = t; aviso.hidden = false; }
+        if (telefone.replace(/\D/g, '').length < 10) { avisa('Confira o WhatsApp: informe o DDD e o número.'); return; }
+        if (form.elements.site.value) { avisa('Recebido.'); return; }
+        botao.disabled = true;
+        avisa('Enviando…');
+        fetch('/api/lead', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ nome: nome, telefone: telefone, imovel: NOME, respostas: [{ resposta: 'Página do Casa Parque: pediu contato sobre andares disponíveis' }] }),
+        }).then(function (r) { return r.json().then(function (d) { if (!r.ok || !d.ok) throw new Error(); }); })
+          .then(function () {
+            form.reset();
+            avisa('Recebido! Vou chamar você no WhatsApp.');
+            var id = 'lead_' + Date.now() + '_' + Math.random().toString(36).slice(2, 10);
+            if (window.fbq) fbq('track', 'Lead', { content_name: NOME, content_category: 'formulario' }, { eventID: id });
+            fetch('/api/capi', { method: 'POST', keepalive: true, headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({ event_name: 'Lead', event_id: id, event_source_url: location.href, contato: { telefone: telefone } }) }).catch(function () {});
+          })
+          .catch(function () { botao.disabled = false; avisa('Não consegui enviar agora. Tente de novo ou use o botão do WhatsApp.'); });
+      });
+
+      /* botões de WhatsApp: Lead no Pixel e aviso no CRM */
+      document.querySelectorAll('[data-ev]').forEach(function (a) {
+        a.addEventListener('click', function () {
+          if (window.fbq) fbq('track', 'Lead', { content_name: NOME, content_category: a.dataset.ev });
+          try {
+            fetch('/api/clique', { method: 'POST', keepalive: true, headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({ pagina: 'casa-parque', botao: a.dataset.ev }) });
+          } catch (e) { /* nunca atrapalha a abertura do WhatsApp */ }
+        });
+      });
+    })();
+  </script>
+
+  <style is:global>
+    :root {
+      --cp-verde: #26362c;
+      --cp-salvia: #9fb3a5;
+      --cp-salvia-clara: #dfe7e0;
+      --cp-terra: #b8431a;
+      --cp-vinho: #7c2b29;
+      --cp-linho: #f6f3ec;
+      --cp-branco: #fffdf9;
+      --cp-tinta: #22302a;
+      --cp-tinta-2: #55635b;
+      --cp-linha: rgba(38, 54, 44, .18);
+      --cp-serif: 'Playfair Display Variable', Georgia, serif;
+      --cp-sans: 'Urbanist Variable', system-ui, -apple-system, Arial, sans-serif;
+    }
+    html { scroll-behavior: smooth; }
+    body.lp-body { background: var(--cp-linho); color: var(--cp-tinta); font-family: var(--cp-sans); font-size: 17px; line-height: 1.65; }
+    body.lp-body .lp-foot { margin-top: 0; background: var(--cp-verde); border-top: 0; }
+    body.lp-body .lp-foot-logo { height: 56px !important; width: auto !important; max-width: 70%; margin-bottom: 14px; }
+    body.lp-body :focus-visible { outline: 2px solid var(--cp-terra); outline-offset: 3px; }
+
+    .cp-wrap { max-width: 1160px; margin: 0 auto; padding: 0 24px; }
+    .cp-sec { padding: clamp(64px, 9vw, 128px) 0; }
+    body.lp-body h1, body.lp-body h2, body.lp-body h3 { font-family: var(--cp-serif); font-weight: 500; line-height: 1.12; margin: 0; letter-spacing: -.005em; text-wrap: balance; }
+    body.lp-body h2 { font-size: clamp(2rem, 4.4vw, 3.2rem); }
+    body.lp-body h3 { font-size: clamp(1.35rem, 2.2vw, 1.75rem); }
+    body.lp-body h1 em, body.lp-body h2 em { font-style: italic; font-weight: 400; display: block; }
+    .cp-rot { font-size: .76rem; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: var(--cp-terra); margin: 0 0 14px; }
+    .cp-cab { margin-bottom: clamp(32px, 4vw, 56px); }
+    .cp-sub { max-width: 58ch; color: var(--cp-tinta-2); margin: 16px 0 0; }
+    figure { margin: 0; }
+    figcaption { font-size: .72rem; letter-spacing: .04em; color: var(--cp-tinta-2); margin-top: 8px; }
+
+    .cp-btn { display: inline-flex; justify-content: center; align-items: center; text-align: center; min-height: 52px; padding: 12px 28px; border-radius: 999px; border: 1px solid transparent; font-family: var(--cp-sans); font-weight: 700; font-size: .98rem; cursor: pointer; transition: transform .2s, background .2s, color .2s; }
+    .cp-btn:hover { transform: translateY(-2px); }
+    .cp-btn-terra { background: var(--cp-terra); color: #fff; }
+    .cp-btn-claro { background: var(--cp-branco); color: var(--cp-verde); }
+    .cp-btn-linha { border-color: currentColor; }
+
+    /* abertura em duas metades */
+    .cp-abre { display: grid; grid-template-columns: 1fr; background: var(--cp-salvia-clara); }
+    .cp-abre-txt { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; padding: 40px 24px 56px; }
+    .cp-casa-marca { width: 44px; height: auto; margin-bottom: 36px; }
+    .cp-nome { font-family: var(--cp-sans); font-weight: 300; font-size: clamp(1.3rem, 2.4vw, 1.8rem); letter-spacing: .34em; text-transform: uppercase; margin: 0 0 22px; color: var(--cp-verde); }
+    .cp-nome span { font-family: var(--cp-serif); font-weight: 500; letter-spacing: .08em; }
+    body.lp-body .cp-abre h1 { font-size: clamp(2.3rem, 4.6vw, 3.9rem); color: var(--cp-verde); }
+    body.lp-body .cp-abre h1 em { color: var(--cp-terra); }
+    .cp-abre-meta { max-width: 40ch; color: var(--cp-tinta-2); margin: 22px 0 0; }
+    .cp-abre-acoes { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; color: var(--cp-verde); }
+    .cp-abre-img { position: relative; order: -1; min-height: 40svh; }
+    .cp-abre-img img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .cp-abre-img figcaption { position: absolute; right: 14px; bottom: 10px; color: #fff; text-shadow: 0 1px 4px rgba(0,0,0,.7); }
+    @media (max-width: 899px) {
+      .cp-abre-txt { padding-top: 24px; }
+      .cp-casa-marca { width: 32px; margin-bottom: 18px; }
+      .cp-nome { margin-bottom: 14px; }
+      body.lp-body .cp-abre h1 { font-size: 2.1rem; }
+      .cp-abre-meta { margin-top: 14px; }
+      .cp-abre-acoes { margin-top: 22px; }
+    }
+    @media (min-width: 900px) {
+      .cp-abre { grid-template-columns: minmax(420px, 42%) 1fr; min-height: 100svh; }
+      .cp-abre-txt { padding: 56px clamp(32px, 5vw, 80px); }
+      .cp-abre-img { order: 0; min-height: 0; border-radius: 180px 0 0 0; overflow: hidden; }
+    }
+
+    /* ficha: rótulo à esquerda, dado à direita, uma linha por informação */
+    .cp-ficha { background: var(--cp-verde); color: var(--cp-linho); padding: 28px 0; }
+    .cp-ficha dl { margin: 0 auto; display: grid; grid-template-columns: 1fr; }
+    .cp-ficha dl div { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 14px 0; border-bottom: 1px solid rgba(246,243,236,.16); }
+    .cp-ficha dl div:last-child { border-bottom: 0; }
+    .cp-ficha dt { font-size: .86rem; color: var(--cp-salvia); }
+    .cp-ficha dd { margin: 0; font-family: var(--cp-serif); font-size: 1.35rem; line-height: 1.2; text-align: right; }
+    @media (min-width: 980px) {
+      .cp-ficha dl { grid-template-columns: repeat(5, auto); justify-content: space-between; }
+      .cp-ficha dl div { flex-direction: column; align-items: flex-start; gap: 4px; border-bottom: 0; padding: 8px 0 8px 22px; border-left: 1px solid rgba(246,243,236,.22); }
+      .cp-ficha dd { text-align: left; }
+    }
+
+    .cp-conceito-grade { display: grid; gap: 48px; align-items: center; }
+    .cp-conceito p:not(.cp-rot) { color: var(--cp-tinta-2); max-width: 52ch; margin: 20px 0 0; }
+    .cp-arco img { display: block; width: 100%; height: auto; border-radius: 999px 999px 4px 4px; }
+    @media (min-width: 900px) { .cp-conceito-grade { grid-template-columns: 1.2fr .8fr; gap: 96px; } }
+
+    /* ambientes alternados */
+    .cp-dentro { background: var(--cp-branco); }
+    .cp-amb { display: grid; gap: 22px; align-items: center; margin-bottom: clamp(48px, 7vw, 96px); }
+    .cp-amb:last-child { margin-bottom: 0; }
+    .cp-amb p:not(.cp-rot) { color: var(--cp-tinta-2); margin: 14px 0 0; max-width: 40ch; }
+    .cp-zoom { display: block; width: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; }
+    .cp-zoom img { display: block; width: 100%; height: auto; }
+    .cp-amb .cp-zoom img { aspect-ratio: 3 / 2; object-fit: cover; border-radius: 4px 72px 4px 4px; }
+    @media (min-width: 900px) {
+      .cp-amb { grid-template-columns: 1.9fr 1fr; gap: 56px; }
+      .cp-amb:nth-child(even) { grid-template-columns: 1fr 1.9fr; }
+      .cp-amb:nth-child(even) figure { order: 2; }
+      .cp-amb:nth-child(even) .cp-zoom img { border-radius: 72px 4px 4px 4px; }
+    }
+
+    /* plantas em abas */
+    .cp-plantas { background: var(--cp-salvia-clara); }
+    .cp-abas { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 22px; }
+    .cp-abas button { min-height: 46px; padding: 8px 22px; border-radius: 999px; border: 1px solid var(--cp-verde); background: transparent; color: var(--cp-verde); font: 700 .94rem var(--cp-sans); cursor: pointer; }
+    .cp-abas button[aria-selected="true"] { background: var(--cp-verde); color: var(--cp-linho); }
+    .cp-planta { display: grid; gap: 28px; background: #fff; padding: clamp(16px, 3vw, 36px); border-radius: 20px; margin-bottom: 18px; align-items: center; }
+    .cp-planta[hidden] { display: none; }
+    .cp-planta-area { margin: 8px 0 16px; color: var(--cp-terra); font-weight: 700; }
+    .cp-planta ul, .cp-pavimentos ul { list-style: none; margin: 0; padding: 0; }
+    .cp-planta li, .cp-pavimentos li { padding: 10px 0; border-top: 1px solid var(--cp-linha); font-size: .95rem; }
+    @media (min-width: 960px) { .cp-planta { grid-template-columns: 2.1fr 1fr; gap: 40px; } }
+
+    .cp-video { background: var(--cp-verde); color: var(--cp-linho); }
+    .cp-video h2 { color: var(--cp-linho); }
+    .cp-video .cp-rot { color: var(--cp-salvia); }
+    .cp-player, .cp-iframe { position: relative; display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; padding: 0; border-radius: 20px; overflow: hidden; background: #000; }
+    .cp-player { cursor: pointer; }
+    .cp-player img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .cp-player span { position: absolute; left: 50%; bottom: 7%; transform: translateX(-50%); width: 68px; height: 68px; border-radius: 50%; background: var(--cp-terra); }
+    .cp-player span::after { content: ''; position: absolute; left: 27px; top: 22px; border-style: solid; border-width: 12px 0 12px 19px; border-color: transparent transparent transparent #fff; }
+
+    /* lazer em trilho */
+    .cp-lazer { background: var(--cp-linho); overflow: hidden; }
+    .cp-cab-trilho { display: flex; justify-content: space-between; align-items: flex-end; gap: 20px; }
+    .cp-setas { display: none; gap: 10px; }
+    .cp-setas button { width: 50px; height: 50px; border-radius: 50%; border: 1px solid var(--cp-verde); background: none; color: var(--cp-verde); font-size: 1.2rem; cursor: pointer; }
+    @media (min-width: 760px) { .cp-setas { display: flex; } }
+    .cp-trilho { list-style: none; margin: 0; padding: 0 max(24px, calc((100% - 1112px) / 2)) 18px; scroll-padding: 0 max(24px, calc((100% - 1112px) / 2)); display: grid; grid-auto-flow: column; grid-auto-columns: min(82vw, 520px); gap: 24px; overflow-x: auto; scroll-snap-type: x mandatory; }
+    .cp-trilho li { scroll-snap-align: start; }
+    .cp-trilho .cp-zoom img { aspect-ratio: 4 / 3; object-fit: cover; border-radius: 4px 56px 4px 4px; }
+    body.lp-body .cp-trilho h3 { margin-top: 16px; font-size: 1.3rem; }
+    .cp-trilho p { margin: 6px 0 0; color: var(--cp-tinta-2); font-size: .95rem; }
+    .cp-pavimentos { display: grid; gap: 32px; margin-top: clamp(48px, 7vw, 88px); align-items: center; }
+    .cp-pavimentos .cp-zoom { background: #fff; padding: 14px; border-radius: 20px; }
+    .cp-pavimentos h3 { margin-bottom: 14px; }
+    .cp-pavimentos p { color: var(--cp-tinta-2); font-size: .92rem; }
+    @media (min-width: 900px) { .cp-pavimentos { grid-template-columns: 1.5fr 1fr; gap: 56px; } }
+
+    /* parque */
+    .cp-parque { background: var(--cp-salvia); padding-bottom: clamp(40px, 6vw, 80px); }
+    .cp-parque figure { position: relative; }
+    .cp-parque figure img { display: block; width: 100%; height: min(70svh, 640px); object-fit: cover; }
+    .cp-parque figcaption { position: absolute; right: 14px; top: 10px; margin: 0; color: #fff; text-shadow: 0 1px 4px rgba(0,0,0,.7); }
+    .cp-parque-caixa { position: relative; background: var(--cp-branco); padding: clamp(24px, 4vw, 48px); margin-top: -64px; max-width: 620px; border-radius: 4px 72px 4px 4px; }
+    .cp-parque-caixa > p:not(.cp-rot) { color: var(--cp-tinta-2); margin: 18px 0 0; }
+    .cp-parque dl { display: flex; flex-wrap: wrap; gap: 16px 40px; margin: 24px 0 0; }
+    .cp-parque dt { font-size: .84rem; color: var(--cp-tinta-2); }
+    .cp-parque dd { margin: 0; font-family: var(--cp-serif); font-size: 1.8rem; color: var(--cp-terra); }
+
+    .cp-quem { background: var(--cp-linho); padding-block: 64px; }
+    .cp-quem dl { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; margin: 0; }
+    .cp-quem dl div { border-top: 1px solid var(--cp-linha); padding-top: 12px; }
+    .cp-quem dt { font-size: .82rem; color: var(--cp-tinta-2); }
+    .cp-quem dd { margin: 4px 0 0; font-family: var(--cp-serif); font-size: 1.25rem; }
+    @media (min-width: 860px) { .cp-quem dl { grid-template-columns: repeat(4, 1fr); } }
+
+    .cp-contato { background: var(--cp-vinho); color: var(--cp-linho); padding: clamp(64px, 9vw, 120px) 0; }
+    .cp-contato h2 { color: var(--cp-branco); }
+    .cp-contato .cp-rot { color: #f0c3ae; }
+    .cp-contato-grade { display: grid; gap: 44px; align-items: center; }
+    .cp-contato-grade > div > p:not(.cp-rot) { margin: 20px 0 0; max-width: 46ch; color: rgba(246,243,236,.86); }
+    .cp-contato-wa { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+    .cp-form { display: grid; gap: 14px; background: var(--cp-linho); color: var(--cp-tinta); padding: clamp(22px, 3vw, 36px); border-radius: 20px; }
+    .cp-form label { display: grid; gap: 6px; font-size: .88rem; font-weight: 600; }
+    .cp-form label input { width: 100%; box-sizing: border-box; padding: 14px 16px; font: inherit; font-size: 16px; color: var(--cp-tinta); background: #fff; border: 1px solid var(--cp-linha); border-radius: 10px; }
+    .cp-form button { width: 100%; }
+    .cp-form button:disabled { opacity: .6; cursor: default; }
+    .cp-form small { font-size: .76rem; color: var(--cp-tinta-2); text-align: center; }
+    .cp-form small a { text-decoration: underline; }
+    .cp-aviso { margin: 0; text-align: center; color: var(--cp-terra); font-weight: 700; }
+    .cp-isca { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+    @media (min-width: 900px) { .cp-contato-grade { grid-template-columns: 1.2fr .8fr; gap: 80px; } }
+
+    .cp-legal { background: #1b2720; color: rgba(246,243,236,.66); padding: 32px 0; }
+    .cp-legal p { font-size: .76rem; line-height: 1.7; margin: 0; text-align: center; }
+
+    .cp-fixo { position: fixed; left: 16px; right: 16px; bottom: calc(14px + env(safe-area-inset-bottom)); z-index: 50; display: flex; justify-content: center; align-items: center; min-height: 52px; border-radius: 999px; background: var(--cp-terra); color: #fff; font-weight: 700; box-shadow: 0 10px 28px rgba(0,0,0,.3); transition: transform .25s, visibility .25s; }
+    .cp-fixo.cp-some { transform: translateY(140%); visibility: hidden; }
+    @media (min-width: 900px) { .cp-fixo { left: auto; right: 28px; padding: 0 30px; } }
+
+    .cp-lb { border: 0; padding: 0; background: transparent; max-width: 96vw; max-height: 96vh; overflow: visible; }
+    .cp-lb::backdrop { background: rgba(15, 24, 19, .92); }
+    .cp-lb img { display: block; max-width: 96vw; max-height: 90vh; width: auto; height: auto; background: #fff; }
+    .cp-lb button { position: absolute; top: -42px; right: 0; background: none; border: 0; color: #fff; font-size: 1.4rem; cursor: pointer; padding: 6px 10px; }
+
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .cp-btn, .cp-fixo { transition: none; } }
+  </style>
+</LP>

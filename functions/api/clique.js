@@ -2,8 +2,8 @@
 // O clique não identifica a pessoa; vira só um aviso no CRM para o Marcus cadastrar o lead.
 import { enviarAoCrm } from '../_lib/crm.js';
 
-const PAGINAS = { loren: 'Loren Residence' };
-const BOTOES = { agendar: 'Agendar visita', whatsapp: 'Falar no WhatsApp' };
+const PAGINAS = { loren: 'Loren Residence', 'casa-parque': 'Casa Parque' };
+const BOTOES = { agendar: 'Agendar visita', whatsapp: 'Falar no WhatsApp', andares: 'Consultar andares' };
 
 export async function onRequestPost(context) {
   const { request, env } = context;

@@ -56,6 +56,7 @@ const siteLd = {
 const path = Astro.url.pathname;
 const ehHome = path === '/' || path === '';
 const ehZonaSul = path.startsWith('/zona-sul');
+const ehGestoes = path.startsWith('/gestoes-exclusivas');
 const ehContato = path.startsWith('/contato');
 ---
 
@@ -141,6 +142,8 @@ const ehContato = path.startsWith('/contato');
             </div>
           </div>
 
+          <a href="/gestoes-exclusivas/" class={ehGestoes ? 'ativo' : ''}>Gestões Exclusivas</a>
+
           <a href="/contato/" class={ehContato ? 'ativo' : ''}>Contato</a>
         </nav>
 
@@ -168,6 +171,7 @@ const ehContato = path.startsWith('/contato');
               <h4 class="rotulo">Navegar</h4>
               <a href="/">Home</a>
               <a href="/zona-sul/">Zona Sul</a>
+              <a href="/gestoes-exclusivas/">Gestões Exclusivas</a>
               <a href="/contato/">Contato</a>
               <a href="/privacidade/">Privacidade</a>
             </div>

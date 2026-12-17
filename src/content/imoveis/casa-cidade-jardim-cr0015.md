@@ -18,7 +18,7 @@ fotos: casa-cidade-jardim-cr0015
 capa: 1
 ---
 
-Casa térrea nova, pronta para morar, no Cidade Jardim — bairro consolidado da Zona Sul de Uberlândia, com fácil acesso a comércios, serviços e vias de deslocamento.
+Casa térrea nova, pronta para morar, no Cidade Jardim, bairro consolidado da Zona Sul de Uberlândia, com fácil acesso a comércios, serviços e vias de deslocamento.
 
 ## O imóvel
 

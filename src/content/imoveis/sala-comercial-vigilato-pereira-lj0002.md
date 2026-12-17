@@ -15,7 +15,7 @@ fotos: sala-comercial-vigilato-pereira-lj0002
 capa: 7
 ---
 
-Loja já locada no Vigilato Pereira, região estratégica da Zona Sul, com fácil acesso e excelente visibilidade — ótima oportunidade para investidor.
+Loja já locada no Vigilato Pereira, região estratégica da Zona Sul, com fácil acesso e excelente visibilidade, ótima oportunidade para investidor.
 
 ## O imóvel
 

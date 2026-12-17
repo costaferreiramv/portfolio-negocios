@@ -16,7 +16,7 @@ fotos: apartamento-parque-una-un0015
 capa: 4
 ---
 
-Apartamento em lançamento no Parque Una — uma das regiões mais valorizadas da Zona Sul de Uberlândia, ao lado do Uberlândia Shopping e próximo à UNITRI.
+Apartamento em lançamento no Parque Una, uma das regiões mais valorizadas da Zona Sul de Uberlândia, ao lado do Uberlândia Shopping e próximo à UNITRI.
 
 ## O imóvel
 

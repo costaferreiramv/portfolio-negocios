@@ -15,7 +15,7 @@ fotos: sala-comercial-vigilato-pereira-lj0003
 capa: 7
 ---
 
-Loja nova no Vigilato Pereira, região estratégica da Zona Sul, com fácil acesso e excelente visibilidade — ideal para diversos tipos de negócio e prestação de serviços.
+Loja nova no Vigilato Pereira, região estratégica da Zona Sul, com fácil acesso e excelente visibilidade, ideal para diversos tipos de negócio e prestação de serviços.
 
 ## O imóvel
 

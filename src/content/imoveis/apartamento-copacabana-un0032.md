@@ -17,7 +17,7 @@ fotos: apartamento-copacabana-un0032
 capa: 1
 ---
 
-Apartamento de altíssimo padrão na região mais nobre do Copacabana, exatamente em frente ao Praia Clube e a poucos metros da Avenida Rondon Pacheco — uma das localizações mais exclusivas e valorizadas de Uberlândia.
+Apartamento de altíssimo padrão na região mais nobre do Copacabana, exatamente em frente ao Praia Clube e a poucos metros da Avenida Rondon Pacheco, uma das localizações mais exclusivas e valorizadas de Uberlândia.
 
 ## O imóvel
 

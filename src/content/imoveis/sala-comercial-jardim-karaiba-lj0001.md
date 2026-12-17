@@ -16,7 +16,7 @@ fotos: sala-comercial-jardim-karaiba-lj0001
 capa: 1
 ---
 
-Loja nova em ponto estratégico do Jardim Karaíba, em frente ao UMC, com grande fluxo de pessoas e excelente visibilidade — ideal para diversos segmentos comerciais.
+Loja nova em ponto estratégico do Jardim Karaíba, em frente ao UMC, com grande fluxo de pessoas e excelente visibilidade, ideal para diversos segmentos comerciais.
 
 ## O imóvel
 

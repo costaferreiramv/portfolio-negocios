@@ -23,7 +23,7 @@ Apartamento de alto padrão à venda no Jardim Sul, em uma das regiões mais nob
 
 - 130 m² de área privativa, com planta inteligente e total aproveitamento dos espaços
 - Sala de estar ampla em dois ambientes, com excelente iluminação natural
-- 3 suítes completas com armários planejados de alta qualidade — suíte master com closet exclusivo
+- 3 suítes completas com armários planejados de alta qualidade, suíte master com closet exclusivo
 - Cozinha moderna e funcional, rica em marcenaria planejada sob medida
 - Lavabo para a área social e área de serviço independente
 - Projeto de decoração e interiores assinado por decoradora renomada de Uberlândia, com o imóvel pronto para morar

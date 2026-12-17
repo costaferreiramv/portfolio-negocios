@@ -36,7 +36,7 @@ Apartamento amplo no Saraiva, com sacada de vista privilegiada para a Avenida Ro
 - Distribuição interna eficiente e totalmente planejada
 - Vista privilegiada
 - Segurança reforçada com portaria física e digital
-- Três vagas de garagem — diferencial na região
+- Três vagas de garagem, diferencial na região
 
 ## Condições
 

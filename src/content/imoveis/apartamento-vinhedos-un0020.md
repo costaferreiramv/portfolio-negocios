@@ -18,7 +18,7 @@ fotos: apartamento-vinhedos-un0020
 capa: 1
 ---
 
-Apartamento de alto padrão no Complexo Vinhedos, totalmente mobiliado e decorado, com vista permanente e panorâmica — região nobre e valorizada da Zona Sul, com infraestrutura completa e fácil acesso às principais vias da cidade.
+Apartamento de alto padrão no Complexo Vinhedos, totalmente mobiliado e decorado, com vista permanente e panorâmica, região nobre e valorizada da Zona Sul, com infraestrutura completa e fácil acesso às principais vias da cidade.
 
 ## O imóvel
 

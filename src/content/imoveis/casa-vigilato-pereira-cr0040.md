@@ -24,7 +24,7 @@ Sobrado de esquina em localização nobre e estratégica no Vigilato Pereira, a 
 - 387,42 m² de área construída em terreno de esquina de 360 m², em três níveis
 - Subsolo com garagem coberta para 4 carros, quarto de despejo e portões eletrônicos
 - Térreo com hall, lavabo, salas de estar, TV e jantar, cozinha planejada, lavanderia e dependência completa de empregada
-- Pavimento superior com hall, roupeiro e 3 suítes com armários — a máster com closet, hidromassagem e sacada
+- Pavimento superior com hall, roupeiro e 3 suítes com armários, a máster com closet, hidromassagem e sacada
 - Acabamentos em madeira, cerâmica e mármore
 
 ## Lazer

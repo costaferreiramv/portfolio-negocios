@@ -28,7 +28,7 @@ Casa térrea de esquina no Cidade Jardim, a poucos minutos do Praia Clube, com a
 - Portas e esquadrias desenvolvidas sob medida
 - Sala ampla e arejada, projetada para dois ambientes integrados
 - Cozinha espaçosa e funcional
-- 3 dormitórios confortáveis, sendo 2 suítes privativas — a suíte máster com closet
+- 3 dormitórios confortáveis, sendo 2 suítes privativas, a suíte máster com closet
 - Banheiro social completo
 - Área de serviço independente, com acesso lateral exclusivo
 - Garagem ampla para 4 carros

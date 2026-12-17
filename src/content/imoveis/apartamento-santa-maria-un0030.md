@@ -16,7 +16,7 @@ fotos: apartamento-santa-maria-un0030
 capa: 1
 ---
 
-Apartamento de 89 m² no bairro Santa Maria, em localização estratégica próxima à UFU, supermercados e padarias — praticidade no dia a dia com boa liquidez de revenda.
+Apartamento de 89 m² no bairro Santa Maria, em localização estratégica próxima à UFU, supermercados e padarias, praticidade no dia a dia com boa liquidez de revenda.
 
 ## O imóvel
 

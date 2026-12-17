@@ -18,7 +18,7 @@ fotos: cobertura-vinhedos-uc0001
 capa: 28
 ---
 
-Cobertura linear sofisticada no Complexo Vinhedos, com piscina privativa aquecida e vista panorâmica da Zona Sul de Uberlândia — região valorizada, com fácil acesso a comércios, restaurantes, serviços e vias importantes.
+Cobertura linear sofisticada no Complexo Vinhedos, com piscina privativa aquecida e vista panorâmica da Zona Sul de Uberlândia, região valorizada, com fácil acesso a comércios, restaurantes, serviços e vias importantes.
 
 ## O imóvel
 

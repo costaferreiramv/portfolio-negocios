@@ -17,7 +17,7 @@ fotos: casa-itapema-sul-cr0044
 capa: 19
 ---
 
-Casa térrea de alto padrão no Itapema Sul, em terreno generoso com quintal amplo, jardim consolidado e espaço gourmet — em um dos setores mais valorizados da Zona Sul de Uberlândia.
+Casa térrea de alto padrão no Itapema Sul, em terreno generoso com quintal amplo, jardim consolidado e espaço gourmet, em um dos setores mais valorizados da Zona Sul de Uberlândia.
 
 ## O imóvel
 

@@ -18,7 +18,7 @@ fotos: apartamento-vinhedos-un0012
 capa: 1
 ---
 
-Apartamento alto padrão no Complexo Vinhedos, em andar alto, com vista panorâmica para o Parque Una e para o Uberlândia Shopping — região nobre da Zona Sul, com estrutura de lazer completa e fácil acesso a comércios e serviços.
+Apartamento alto padrão no Complexo Vinhedos, em andar alto, com vista panorâmica para o Parque Una e para o Uberlândia Shopping, região nobre da Zona Sul, com estrutura de lazer completa e fácil acesso a comércios e serviços.
 
 ## O imóvel
 

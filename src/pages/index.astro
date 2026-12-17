@@ -120,7 +120,7 @@ const eixosImg = await Promise.all(
 ---
 
 <Base
-  title="Portfólio Negócios Imobiliários — Imóveis à venda na Zona Sul de Uberlândia"
+  title="Portfólio Negócios Imobiliários | Imóveis à venda na Zona Sul de Uberlândia"
   description="Curadoria de imóveis à venda na Zona Sul de Uberlândia, apresentada diretamente pelo corretor Marcus Vinícius. Busque em linguagem natural e fale direto com o corretor."
 >
   <!-- HERO: forma de trabalhar + busca livre -->
@@ -283,7 +283,7 @@ const eixosImg = await Promise.all(
       </div>
       <div class="grade" id="res-grade"></div>
       <div id="res-vazio" class="res-vazio" hidden>
-        <p>Não achei um imóvel que bata exatamente com isso na seleção atual — mas o estoque muda o tempo todo. Me conte o que procura que eu busco pra você.</p>
+        <p>Não achei um imóvel que bata exatamente com isso na seleção atual, mas o estoque muda o tempo todo. Me conte o que procura que eu busco pra você.</p>
         <a class="btn-wa" href={WA_BUSCA} target="_blank" rel="noopener">Falar com o Marcus</a>
       </div>
     </div>
@@ -301,7 +301,7 @@ const eixosImg = await Promise.all(
         {eixosImg.map((e) => (
           <a class="eixo-card reveal" href={`/zona-sul/${e.id}/`}>
             <div class="eixo-foto">
-              <img src={e.img.src} srcset={e.img.srcSet.attribute} sizes="(max-width:760px) 90vw, 380px" alt={`Zona Sul — ${e.nome}`} loading="lazy" />
+              <img src={e.img.src} srcset={e.img.srcSet.attribute} sizes="(max-width:760px) 90vw, 380px" alt={`Zona Sul: ${e.nome}`} loading="lazy" />
             </div>
             <div class="eixo-card-corpo">
               <h3>{e.nome}</h3>

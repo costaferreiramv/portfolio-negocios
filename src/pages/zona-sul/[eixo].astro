@@ -33,19 +33,19 @@ const waMsg = encodeURIComponent(
 const WA_LINK = `https://wa.me/5534996396869?text=${waMsg}`;
 
 const descricaoMeta =
-  `${eixo.nome} — imóveis à venda na Zona Sul de Uberlândia. ${eixo.descricao} ` +
+  `${eixo.nome}: imóveis à venda na Zona Sul de Uberlândia. ${eixo.descricao} ` +
   `Curadoria direta com o corretor Marcus Vinícius.`;
 
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'CollectionPage',
-  name: `${eixo.nome} — Zona Sul de Uberlândia`,
+  name: `${eixo.nome}, Zona Sul de Uberlândia`,
   description: eixo.descricao,
   about: eixo.areas.length ? eixo.areas.join(', ') : 'Condomínios horizontais da Zona Sul',
 };
 ---
 
-<Base title={`${eixo.nome} — Imóveis na Zona Sul de Uberlândia | Portfólio Negócios`} description={descricaoMeta}>
+<Base title={`${eixo.nome} | Imóveis na Zona Sul de Uberlândia | Portfólio Negócios`} description={descricaoMeta}>
   <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
 
   <div class="prop-head">
@@ -125,7 +125,7 @@ const jsonLd = {
       ) : (
         <div class="vazio">
           <p>
-            Ainda não há um imóvel publicado neste eixo — mas é território que
+            Ainda não há um imóvel publicado neste eixo, mas é território que
             acompanho de perto. Me diga o que você procura por aqui e eu aviso
             assim que entrar algo à altura.
           </p>

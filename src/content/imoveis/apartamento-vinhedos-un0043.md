@@ -17,7 +17,7 @@ fotos: apartamento-vinhedos-un0043
 capa: 1
 ---
 
-Apartamento totalmente equipado e pronto para morar no Complexo Vinhedos, com ambientes planejados, climatizados e mobiliados — praticidade e conforto desde o primeiro dia.
+Apartamento totalmente equipado e pronto para morar no Complexo Vinhedos, com ambientes planejados, climatizados e mobiliados, praticidade e conforto desde o primeiro dia.
 
 ## O imóvel
 

@@ -18,7 +18,7 @@ const eixos = await Promise.all(
 ---
 
 <Base
-  title="Zona Sul de Uberlândia em 6 eixos — Portfólio Negócios"
+  title="Zona Sul de Uberlândia em 6 eixos | Portfólio Negócios"
   description="Como a Zona Sul de Uberlândia se divide em eixos: condomínios horizontais, Complexo Vinhedos, Colina, Praia Clube, Grande Karaíba e mais. Veja os bairros de cada um."
 >
   <div class="prop-head">
@@ -40,7 +40,7 @@ const eixos = await Promise.all(
         {eixos.map((e) => (
           <article class="eixo-det reveal">
             <a class="eixo-det-foto" href={`/zona-sul/${e.id}/`}>
-              <img src={e.img.src} srcset={e.img.srcSet.attribute} sizes="(max-width:760px) 90vw, 340px" alt={`Zona Sul — ${e.nome}`} loading="lazy" />
+              <img src={e.img.src} srcset={e.img.srcSet.attribute} sizes="(max-width:760px) 90vw, 340px" alt={`Zona Sul: ${e.nome}`} loading="lazy" />
             </a>
             <div class="eixo-det-corpo">
               <div class="eixo-det-topo">

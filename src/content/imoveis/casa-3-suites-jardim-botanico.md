@@ -17,7 +17,7 @@ fotos: casa-3-suites-jardim-botanico
 capa: 1
 ---
 
-Casa térrea de projeto contemporâneo no Jardim Botânico — uma das regiões de maior expansão e valorização na Zona Sul de Uberlândia, com urbanismo moderno e fácil acesso a centros comerciais e serviços.
+Casa térrea de projeto contemporâneo no Jardim Botânico, uma das regiões de maior expansão e valorização na Zona Sul de Uberlândia, com urbanismo moderno e fácil acesso a centros comerciais e serviços.
 
 ## O imóvel
 

@@ -17,7 +17,7 @@ fotos: apartamento-3-suites-jardim-sul
 capa: 9
 ---
 
-Apartamento no bairro Jardim Sul, em construção padrão Brasal — uma das regiões mais valorizadas da Zona Sul de Uberlândia, com fácil acesso a serviços, comércios e áreas verdes.
+Apartamento no bairro Jardim Sul, em construção padrão Brasal, uma das regiões mais valorizadas da Zona Sul de Uberlândia, com fácil acesso a serviços, comércios e áreas verdes.
 
 ## O imóvel
 

@@ -17,7 +17,7 @@ fotos: apartamento-4-quartos-santa-maria
 capa: 1
 ---
 
-Apartamento no bairro Santa Maria, em andar alto — com privacidade, boa ventilação e fácil acesso a escolas, serviços e comércios da Zona Sul de Uberlândia.
+Apartamento no bairro Santa Maria, em andar alto, com privacidade, boa ventilação e fácil acesso a escolas, serviços e comércios da Zona Sul de Uberlândia.
 
 ## O imóvel
 

@@ -17,7 +17,7 @@ fotos: apartamento-jardim-das-acacias-un0059
 capa: 1
 ---
 
-Apartamento de 108 m² no Jardim das Acácias, entregue porteira fechada — totalmente mobiliado, montado e decorado. Localização privilegiada, ao lado do complexo Vinhedos, com fácil acesso a comércio, gastronomia e colégios.
+Apartamento de 108 m² no Jardim das Acácias, entregue porteira fechada, totalmente mobiliado, montado e decorado. Localização privilegiada, ao lado do complexo Vinhedos, com fácil acesso a comércio, gastronomia e colégios.
 
 ## O imóvel
 

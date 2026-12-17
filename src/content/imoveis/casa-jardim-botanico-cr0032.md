@@ -17,7 +17,7 @@ fotos: casa-jardim-botanico-cr0032
 capa: 4
 ---
 
-Casa térrea nova, com acabamento de alto padrão, no Jardim Botânico — bairro de alta valorização na Zona Sul de Uberlândia, com infraestrutura completa e excelente qualidade de vida.
+Casa térrea nova, com acabamento de alto padrão, no Jardim Botânico, bairro de alta valorização na Zona Sul de Uberlândia, com infraestrutura completa e excelente qualidade de vida.
 
 ## O imóvel
 

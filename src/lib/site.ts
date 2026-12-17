@@ -10,7 +10,7 @@ export const CONTATO = {
   creci: 'CRECI 42.766',
   cnpj: 'CNPJ 08.869.898/0001-40',
   razao: 'Portfólio Negócios Imobiliários LTDA ME',
-  cidade: 'Uberlândia — MG',
+  cidade: 'Uberlândia, MG',
 };
 
 /** Monta um link de WhatsApp com mensagem pré-preenchida. */

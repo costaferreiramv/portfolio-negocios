@@ -244,7 +244,7 @@
     if (f.vaga) p.push(f.vaga + '+ vagas');
     if (f.areaMin) p.push(f.areaMin + '+ m²');
     if (f.areaMax) p.push('até ' + f.areaMax + ' m²');
-    if (f.precoMin && f.precoMax) p.push(brl(f.precoMin) + ' – ' + brl(f.precoMax));
+    if (f.precoMin && f.precoMax) p.push(brl(f.precoMin) + ' a ' + brl(f.precoMax));
     else if (f.precoMax) p.push('até ' + brl(f.precoMax));
     else if (f.precoMin) p.push('a partir de ' + brl(f.precoMin));
     if (f.locais && f.locais.length) {
@@ -288,7 +288,7 @@
     }
     if (relaxados.length) {
       const nomes = relaxados.map((k) => ROTULO_DURO[k]);
-      msg += ' — sem correspondência exata; ampliei ' + nomes.join(' e ') + ' para mostrar o mais próximo';
+      msg += '. Sem correspondência exata; ampliei ' + nomes.join(' e ') + ' para mostrar o mais próximo';
     }
     interp.textContent = msg;
     resTitulo.textContent =

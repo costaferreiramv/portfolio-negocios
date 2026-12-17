@@ -26,7 +26,7 @@ Casa totalmente térrea, de alto padrão, no Condomínio GSP Arts, com infraestr
 ## O imóvel
 
 - 283 m² de área construída em terreno de 513 m², totalmente em pavimento térreo
-- 4 quartos, todos suíte, sendo 2 com closet — suíte máster com amplo closet e banheiro com cubas e chuveiros duplos
+- 4 quartos, todos suíte, sendo 2 com closet, suíte máster com amplo closet e banheiro com cubas e chuveiros duplos
 - Sala de estar e jantar em 2 ambientes, com pé-direito duplo de 4,5 metros
 - Cozinha gourmet moderna, integrada à área social
 - Escritório privativo para home office

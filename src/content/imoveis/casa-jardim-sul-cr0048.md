@@ -23,7 +23,7 @@ Sobrado de alto padrão no Jardim Sul, em localização nobre e tranquila da Zon
 
 - 280 m² de área construída em terreno de 360 m²
 - 2 vagas de garagem
-- 4 dormitórios, sendo 3 suítes — a suíte máster com closet amplo
+- 4 dormitórios, sendo 3 suítes, a suíte máster com closet amplo
 - Escritório privativo com sacada
 - Piso laminado de alta qualidade e marcenaria planejada em todos os ambientes
 - Sala ampla e sala de jantar integradas por um charmoso jardim de inverno

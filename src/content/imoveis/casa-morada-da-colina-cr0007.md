@@ -17,7 +17,7 @@ fotos: casa-morada-da-colina-cr0007
 capa: 1
 ---
 
-Sobrado no Morada da Colina, com ambientes amplos e integrados, home cinema e amplo espaço gourmet — em uma das melhores localizações da Zona Sul.
+Sobrado no Morada da Colina, com ambientes amplos e integrados, home cinema e amplo espaço gourmet, em uma das melhores localizações da Zona Sul.
 
 ## O imóvel
 

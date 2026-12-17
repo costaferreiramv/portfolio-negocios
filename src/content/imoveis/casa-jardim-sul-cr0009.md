@@ -17,7 +17,7 @@ fotos: casa-jardim-sul-cr0009
 capa: 3
 ---
 
-Casa de alto padrão no Jardim Sul, a apenas 100 metros da Avenida Landscape, na melhor região de bairro aberto da Zona Sul de Uberlândia — área valorizada, tranquila e ideal para quem busca sofisticação e praticidade no dia a dia.
+Casa de alto padrão no Jardim Sul, a apenas 100 metros da Avenida Landscape, na melhor região de bairro aberto da Zona Sul de Uberlândia, área valorizada, tranquila e ideal para quem busca sofisticação e praticidade no dia a dia.
 
 ## O imóvel
 

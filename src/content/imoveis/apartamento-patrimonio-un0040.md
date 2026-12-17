@@ -17,7 +17,7 @@ fotos: apartamento-patrimonio-un0040
 capa: 1
 ---
 
-Apartamento no bairro Patrimônio, a poucos minutos do Praia Clube — uma vizinhança tranquila e arborizada, com a conveniência de estar perto de um dos maiores complexos de lazer da cidade.
+Apartamento no bairro Patrimônio, a poucos minutos do Praia Clube, uma vizinhança tranquila e arborizada, com a conveniência de estar perto de um dos maiores complexos de lazer da cidade.
 
 ## O imóvel
 

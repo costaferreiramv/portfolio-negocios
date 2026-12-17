@@ -25,7 +25,7 @@ Casa de alto padrão no Condomínio GSP Arts, na Zona Sul de Uberlândia, com lo
 ## O imóvel
 
 - 239 m² de área construída em terreno de 420 m²
-- 3 quartos, todos suíte — suíte máster com banheira luxuosa
+- 3 quartos, todos suíte, suíte máster com banheira luxuosa
 - 4 banheiros e ampla lavanderia
 - Área de lazer com saída direta para a piscina
 - 4 vagas de garagem

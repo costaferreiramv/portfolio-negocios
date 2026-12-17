@@ -17,7 +17,7 @@ fotos: apartamento-patrimonio-un0041
 capa: 4
 ---
 
-Apartamento de altíssimo padrão no Patrimônio, exatamente em frente ao Praia Clube, a poucos metros da Avenida Rondon Pacheco — uma das localizações mais exclusivas e valorizadas de Uberlândia.
+Apartamento de altíssimo padrão no Patrimônio, exatamente em frente ao Praia Clube, a poucos metros da Avenida Rondon Pacheco, uma das localizações mais exclusivas e valorizadas de Uberlândia.
 
 ## O imóvel
 

@@ -46,6 +46,10 @@ const ocultaBairro = eixoOcultaBairro(d.eixo);
 // Rótulo de localização usado no lugar do bairro quando ele fica oculto.
 const local = ocultaBairro ? (d.nomeCondominio ? `Condomínio ${d.nomeCondominio}` : 'Condomínio fechado') : d.bairro;
 
+// Título do Google: não repete o bairro que o título do imóvel já traz.
+const semAcento = (t: string) => t.normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase();
+const bairroSeo = ocultaBairro ? 'Zona Sul' : d.bairro;
+const tituloSeo = `${d.titulo}${semAcento(d.titulo).includes(semAcento(bairroSeo)) ? ',' : ` | ${bairroSeo},`} Uberlândia | Portfólio Negócios`;
 const WA_LINK = waLink(`Olá Marcus, vi no site o imóvel "${d.titulo}" (código ${d.codigo}) e gostaria de sanar uma dúvida.`);
 
 const medidas = [`${d.areaUtil} m²`, d.suites > 0 && `${d.suites} ${d.suites === 1 ? 'suíte' : 'suítes'}`, d.vagas > 0 && `${d.vagas} ${d.vagas === 1 ? 'vaga' : 'vagas'}`].filter(Boolean).join(', ');
@@ -85,7 +89,7 @@ const breadcrumbLd = {
 ---
 
 <Base
-  title={`${d.titulo} | ${ocultaBairro ? 'Zona Sul' : d.bairro}, Uberlândia | Portfólio Negócios`}
+  title={tituloSeo}
   description={descricaoMeta}
   image={ogImovel}
   ogType="article"
